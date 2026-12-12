@@ -1,0 +1,123 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: calc(100vh - 88px);
+  max-height: 860px;
+  padding: 120px 0 80px;
+  color: $color-white;
+  overflow: hidden;
+
+  @include mobile {
+    min-height: calc(100vh - 72px);
+    max-height: none;
+    padding: 80px 0 56px;
+  }
+
+  // Нижний синий градиент из переменных макета
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 45%;
+    background: $gradient-blue-fade;
+    pointer-events: none;
+    z-index: 1;
+
+    @include mobile {
+      height: 55%;
+      background: linear-gradient(
+        180deg,
+        rgba(0, 34, 120, 0) 0%,
+        #0a1f5c 65%,
+        #0a1f5c 100%
+      );
+    }
+  }
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+  }
+
+  &__container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+  }
+
+  &__content {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  &__title {
+    margin-bottom: 14px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    color: $color-white;
+
+    @include tablet {
+      font-size: 38px;
+    }
+
+    @include mobile {
+      font-size: 30px;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+  }
+
+  &__subtitle {
+    margin-bottom: 32px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: rgba($color-white, 0.92);
+
+    @include mobile {
+      font-size: 16px;
+      margin-bottom: 28px;
+      padding: 0 10px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    @include mobile {
+      flex-direction: column;
+      gap: 14px;
+      max-width: 280px;
+      margin: 0 auto;
+    }
+  }
+
+  &__btn {
+    min-width: 210px;
+
+    @include mobile {
+      width: 100%;
+    }
+  }
+}

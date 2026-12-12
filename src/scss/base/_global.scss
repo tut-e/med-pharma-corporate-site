@@ -19,8 +19,8 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 14px 28px;
+  gap: 10px;
+  padding: 15px 28px;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.2;
@@ -29,13 +29,34 @@ body {
   border-radius: 10px;
   transition:
     background-color $transition-base,
+    color $transition-base,
     transform $transition-base;
+
+  &__icon {
+    flex-shrink: 0;
+    transition: transform $transition-base;
+  }
 
   &:hover {
     background-color: $color-accent-hover;
+
+    .btn__icon {
+      transform: translateX(4px);
+    }
   }
 
   &:active {
     transform: translateY(1px);
+  }
+
+  // Белый вариант кнопки (Explore Products)
+  &--white {
+    color: $color-primary;
+    background-color: $color-white;
+
+    &:hover {
+      background-color: $color-bg-light;
+      color: $color-accent;
+    }
   }
 }
