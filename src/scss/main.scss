@@ -11,5 +11,7 @@
 @use "blocks/products";
 @use "blocks/values";
 @use "blocks/trusted";
-// @use 'blocks/faq';
-// @use 'blocks/footer';
+@use "blocks/faq";
+@use "blocks/news";
+@use "blocks/cta";
+@use "blocks/footer";

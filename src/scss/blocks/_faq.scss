@@ -1,0 +1,125 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.faq {
+  padding: 96px 0;
+  background-color: $color-white;
+
+  @include mobile {
+    padding: 56px 0;
+  }
+
+  &__title {
+    margin-bottom: 14px;
+  }
+
+  &__subtitle {
+    margin-bottom: 52px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    color: $color-text-dark;
+
+    @include mobile {
+      font-size: 15px;
+      margin-bottom: 36px;
+    }
+  }
+
+  &__list {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+}
+
+.faq-item {
+  border-bottom: 1px solid $color-border;
+
+  &__btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    padding: 24px 0;
+    text-align: left;
+    font-size: 18px;
+    font-weight: 700;
+    color: $color-text-dark;
+    transition: color $transition-base;
+
+    @include mobile {
+      padding: 20px 0;
+      font-size: 16px;
+    }
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+
+  // Плюсик, который поворачивается в крестик при открытии
+  &__icon {
+    position: relative;
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    transition: transform $transition-base;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      background-color: $color-text-dark;
+      transition: background-color $transition-base;
+    }
+
+    &::before {
+      top: 7px;
+      left: 0;
+      width: 16px;
+      height: 2px;
+    }
+
+    &::after {
+      top: 0;
+      left: 7px;
+      width: 2px;
+      height: 16px;
+    }
+  }
+
+  // Плавная анимация раскрытия через CSS Grid
+  &__content {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows $transition-base;
+  }
+
+  &__inner {
+    overflow: hidden;
+
+    p {
+      padding-bottom: 24px;
+      font-size: 16px;
+      line-height: 1.65;
+      color: $color-text-muted;
+      max-width: 820px;
+
+      @include mobile {
+        font-size: 14px;
+        padding-bottom: 20px;
+      }
+    }
+  }
+
+  &.is-open {
+    .faq-item__icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-item__content {
+      grid-template-rows: 1fr;
+    }
+  }
+}
