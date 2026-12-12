@@ -1,0 +1,50 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.trusted {
+  padding: 88px 0;
+  background-color: $color-white;
+
+  @include mobile {
+    order: 1; // На телефоне идёт первым сразу после Why Choose Us
+    padding: 56px 0 32px;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 36px 48px;
+    max-width: 960px;
+    margin: 0 auto;
+
+    @include mobile {
+      gap: 20px 28px;
+    }
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.85;
+    transition:
+      opacity $transition-base,
+      transform $transition-base;
+
+    &:hover {
+      opacity: 1;
+      transform: scale(1.04);
+    }
+
+    img {
+      height: 32px;
+      width: auto;
+
+      @include mobile {
+        height: 24px;
+      }
+    }
+  }
+}

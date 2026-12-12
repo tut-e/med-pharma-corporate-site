@@ -1,0 +1,82 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.values {
+  padding: 96px 0;
+  background-color: $color-primary;
+
+  @include tablet {
+    padding: 72px 0;
+  }
+
+  @include mobile {
+    order: 2; // На телефоне идёт вторым (после Trusted by)
+    padding: 56px 0;
+    background-color: $color-white; // Меняем фон на белый, как в мобильном макете
+  }
+
+  &__title {
+    color: $color-white;
+
+    @include mobile {
+      color: $color-accent;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+  }
+}
+
+.value-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 28px 32px;
+  background-color: $color-bg-light;
+  border-radius: 16px;
+  transition: transform $transition-base;
+
+  @include mobile {
+    padding: 22px 20px;
+    gap: 16px;
+    border: 1px solid $color-border;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+
+  &__icon {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__title {
+    margin-bottom: 8px;
+    font-size: 20px;
+    font-weight: 700;
+    color: $color-accent;
+
+    @include mobile {
+      font-size: 18px;
+    }
+  }
+
+  &__text {
+    font-size: 15px;
+    line-height: 1.55;
+    color: $color-text-secondary;
+  }
+}
