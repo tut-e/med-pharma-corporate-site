@@ -1,0 +1,166 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: $color-white;
+  border-bottom: 1px solid rgba($color-border, 0.5);
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 88px;
+
+    @include mobile {
+      height: 72px;
+    }
+  }
+
+  &__logo {
+    position: relative;
+    z-index: 110;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+
+    img {
+      height: 36px;
+      width: auto;
+
+      @include mobile {
+        height: 30px;
+      }
+    }
+  }
+
+  &__btn {
+    @include tablet {
+      display: none;
+    }
+
+    &--mobile {
+      display: none;
+
+      @include tablet {
+        display: inline-flex;
+        width: 100%;
+        margin-top: 24px;
+      }
+    }
+  }
+}
+
+.nav {
+  @include tablet {
+    position: fixed;
+    inset: 0;
+    z-index: 105;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 96px 24px 40px;
+    background-color: $color-white;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition:
+      opacity $transition-base,
+      visibility $transition-base,
+      transform $transition-base;
+
+    &.is-open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+
+    @include laptop {
+      gap: 24px;
+    }
+
+    @include tablet {
+      flex-direction: column;
+      gap: 24px;
+      text-align: center;
+    }
+  }
+
+  &__link {
+    font-size: 16px;
+    font-weight: 400;
+    color: $color-text-main;
+    transition: color $transition-base;
+
+    &:hover,
+    &--active {
+      color: $color-accent;
+      font-weight: 500;
+    }
+
+    @include tablet {
+      font-size: 20px;
+    }
+  }
+}
+
+// Стилизация кнопки бургера 1-в-1 как на мобильном скриншоте
+.burger {
+  display: none;
+
+  @include tablet {
+    position: relative;
+    z-index: 110;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    padding: 0 11px;
+    background-color: $color-bg-tint;
+    border: 1px solid $color-border;
+    border-radius: 10px;
+    transition: background-color $transition-base;
+  }
+
+  &__line {
+    display: block;
+    height: 2px;
+    background-color: $color-accent;
+    border-radius: 2px;
+    transition:
+      transform $transition-base,
+      width $transition-base;
+
+    &--top {
+      width: 20px;
+    }
+
+    &--bottom {
+      width: 14px; // Нижняя линия короче, как в макете
+    }
+  }
+
+  // Анимация превращения в крестик при открытии меню
+  &.is-active {
+    .burger__line--top {
+      transform: translateY(4px) rotate(45deg);
+    }
+
+    .burger__line--bottom {
+      width: 20px;
+      transform: translateY(-4px) rotate(-45deg);
+    }
+  }
+}

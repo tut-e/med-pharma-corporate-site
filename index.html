@@ -2,12 +2,62 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>med-pharma-site</title>
+    <meta
+      name="description"
+      content="NurturaRx — A New Era in Medicine. Innovative pharmaceutical solutions and healthcare products."
+    />
+    <title>NurturaRx — A New Era in Medicine</title>
   </head>
   <body>
-    <div id="app"></div>
+    <!-- Шапка сайта -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="#" class="header__logo" aria-label="NurturaRx Home">
+          <img src="/img/logo.svg" alt="NurturaRx" width="155" height="36" />
+        </a>
+
+        <nav class="header__nav nav" aria-label="Main Navigation">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#" class="nav__link nav__link--active">Home</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link">About us</a>
+            </li>
+            <li class="nav__item">
+              <a href="#products" class="nav__link">Products</a>
+            </li>
+            <li class="nav__item">
+              <a href="#news" class="nav__link">News &amp; Updates</a>
+            </li>
+          </ul>
+          <a href="#contact" class="btn header__btn header__btn--mobile"
+            >Contact us</a
+          >
+        </nav>
+
+        <a href="#contact" class="btn header__btn">Contact us</a>
+
+        <!-- Кнопка бургер-меню (повторяет стиль с макета) -->
+        <button
+          class="burger"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span class="burger__line burger__line--top"></span>
+          <span class="burger__line burger__line--bottom"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Секции добавим дальше -->
+    </main>
+
+    <footer class="footer" id="contact"></footer>
+
     <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>

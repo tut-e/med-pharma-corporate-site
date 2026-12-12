@@ -1,0 +1,41 @@
+@use "vars" as *;
+@use "mixins" as *;
+
+body {
+  font-family: $font-main;
+  color: $color-text-main;
+  background-color: $color-white;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: calc(#{$container-width} + #{$container-padding} * 2);
+  margin: 0 auto;
+  padding: 0 $container-padding;
+}
+
+// Базовый класс для синих кнопок с макета
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.2;
+  color: $color-white;
+  background-color: $color-accent;
+  border-radius: 10px;
+  transition:
+    background-color $transition-base,
+    transform $transition-base;
+
+  &:hover {
+    background-color: $color-accent-hover;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
