@@ -60,3 +60,22 @@ body {
     }
   }
 }
+
+.section-title {
+  margin-bottom: 48px;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  color: $color-accent;
+
+  @include tablet {
+    font-size: 34px;
+    margin-bottom: 36px;
+  }
+
+  @include mobile {
+    font-size: 28px;
+    margin-bottom: 28px;
+  }
+}

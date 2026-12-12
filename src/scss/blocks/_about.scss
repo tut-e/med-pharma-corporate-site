@@ -1,0 +1,115 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.about {
+  padding: 96px 0;
+  background-color: $color-white;
+
+  @include tablet {
+    padding: 72px 0;
+  }
+
+  @include mobile {
+    padding: 56px 0;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+
+    @include laptop {
+      gap: 40px;
+    }
+
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  &__media {
+    position: relative;
+    max-width: 540px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  &__image-wrap {
+    width: 100%;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  // Синяя квадратная кнопка точно в вырез правого нижнего угла
+  &__corner-btn {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 21%;
+    aspect-ratio: 1 / 1;
+    color: $color-white;
+    background-color: $color-accent;
+    border-radius: 22px;
+    transition:
+      background-color $transition-base,
+      transform $transition-base;
+
+    @include mobile {
+      border-radius: 14px;
+    }
+
+    svg {
+      width: 26%;
+      height: 26%;
+      transition: transform $transition-base;
+    }
+
+    &:hover {
+      background-color: $color-accent-hover;
+
+      svg {
+        transform: translateX(4px);
+      }
+    }
+  }
+
+  &__content {
+    max-width: 520px;
+
+    @include tablet {
+      max-width: 100%;
+    }
+  }
+
+  &__text {
+    margin-bottom: 32px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.65;
+    color: $color-text-secondary;
+
+    strong {
+      font-weight: 700;
+      color: $color-text-dark;
+    }
+
+    @include mobile {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+  }
+
+  &__btn {
+    min-width: 180px;
+  }
+}
