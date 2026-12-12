@@ -91,3 +91,11 @@ body {
   white-space: nowrap;
   border: 0;
 }
+
+section[id] {
+  scroll-margin-top: 88px;
+
+  @include mobile {
+    scroll-margin-top: 72px;
+  }
+}
