@@ -1,0 +1,70 @@
+@use "../base/vars" as *;
+@use "../base/mixins" as *;
+
+.why-us {
+  padding: 88px 0;
+  color: $color-white;
+  background-color: $color-primary; // #002278 из ваших переменных
+
+  @include tablet {
+    padding: 64px 0;
+  }
+
+  @include mobile {
+    padding: 56px 0;
+  }
+
+  &__container {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    align-items: center;
+    gap: 80px;
+
+    @include laptop {
+      grid-template-columns: 260px 1fr;
+      gap: 48px;
+    }
+
+    @include tablet {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+
+  &__title {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: $color-white;
+
+    @include tablet {
+      font-size: 32px;
+
+      br {
+        display: none; // На планшетах и телефонах заголовок в одну строку
+      }
+    }
+
+    @include mobile {
+      font-size: 28px;
+    }
+  }
+
+  &__text {
+    max-width: 720px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.65;
+    color: rgba($color-white, 0.9);
+
+    strong {
+      font-weight: 700;
+      color: $color-white;
+    }
+
+    @include mobile {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+  }
+}
