@@ -8,6 +8,21 @@
       content="NurturaRx — A New Era in Medicine. Innovative pharmaceutical solutions and healthcare products."
     />
     <title>NurturaRx — A New Era in Medicine</title>
+
+    <link
+      rel="preload"
+      as="image"
+      href="/img/hero-bg-mobile.webp"
+      media="(max-width: 767px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/img/hero-bg-desktop.webp"
+      media="(min-width: 768px)"
+      fetchpriority="high"
+    />
   </head>
   <body>
     <!-- Шапка сайта -->
@@ -57,9 +72,12 @@
       <section class="hero" id="home">
         <!-- Адаптивный фон через picture для высокой скорости загрузки -->
         <picture class="hero__bg">
-          <source srcset="/img/hero-bg-mobile.jpg" media="(max-width: 767px)" />
+          <source
+            srcset="/img/hero-bg-mobile.webp"
+            media="(max-width: 767px)"
+          />
           <img
-            src="/img/hero-bg-desktop.jpg"
+            src="/img/hero-bg-desktop.webp"
             alt="Medical professional in operating room"
             width="1440"
             height="800"
