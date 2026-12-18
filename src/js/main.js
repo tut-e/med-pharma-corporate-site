@@ -4,6 +4,7 @@ import { initFaqAccordion } from "./modules/faq.js";
 import { initScrollSpy } from "./modules/scrollSpy.js";
 import { initCtaForm } from "./modules/ctaForm.js";
 import { initProductSearch } from "./modules/productSearch.js";
+import { initNewsLoadMore } from "./modules/newsLoadMore.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   initBurgerMenu();
@@ -11,4 +12,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initScrollSpy();
   initCtaForm();
   initProductSearch();
+  initNewsLoadMore();
 });

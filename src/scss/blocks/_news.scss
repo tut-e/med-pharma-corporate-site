@@ -101,3 +101,155 @@
     }
   }
 }
+
+/* Синяя полоса уведомлений под шапкой */
+.updates-bar {
+  background-color: #1652f0;
+  color: #ffffff;
+  padding: 10px 0;
+  text-align: center;
+
+  @media (max-width: 767px) {
+    display: none;
+  }
+
+  &__text {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+}
+
+.news--page {
+  padding-top: 56px;
+
+  @media (max-width: 767px) {
+    padding-top: 40px;
+  }
+}
+
+.news__page-title {
+  margin-bottom: 48px;
+
+  @media (max-width: 767px) {
+    margin-bottom: 32px;
+  }
+}
+
+/* Выделенная главная статья */
+.featured-news {
+  max-width: 960px;
+  margin: 0 auto 72px;
+
+  @media (max-width: 767px) {
+    margin-bottom: 48px;
+  }
+
+  &__top {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-bottom: 32px;
+
+    @media (max-width: 991px) {
+      grid-template-columns: 300px 1fr;
+      gap: 28px;
+    }
+
+    @media (max-width: 767px) {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__img {
+    border-radius: 20px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+  }
+
+  &__title {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #334155;
+    margin: 0 0 8px;
+
+    @media (max-width: 767px) {
+      font-size: 20px;
+    }
+  }
+
+  &__date {
+    display: block;
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 20px;
+  }
+
+  &__lead {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #475569;
+    margin: 0;
+
+    strong {
+      color: #1e293b;
+      font-weight: 700;
+    }
+  }
+
+  &__lead-extra {
+    display: none;
+
+    @media (max-width: 767px) {
+      display: inline;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #475569;
+      margin: 0;
+    }
+  }
+
+  &__desktop-only {
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+}
+
+/* Архив новостей и поведение на мобильных */
+.news__grid--archive {
+  @media (max-width: 767px) {
+    &:not(.is-expanded) .news-card:nth-child(n + 4) {
+      display: none;
+    }
+  }
+}
+
+.news__footer--archive {
+  margin-top: 48px;
+  text-align: center;
+
+  &.is-hidden {
+    display: none;
+  }
+}

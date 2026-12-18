@@ -3,11 +3,489 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Our news — NurturaRx</title>
+    <meta
+      name="description"
+      content="Latest news, industry awards, and healthcare updates from NurturaRx."
+    />
+    <title>News &amp; Updates — NurturaRx</title>
   </head>
   <body>
-    <h1>Страница News работает!</h1>
-    <a href="./index.html">Вернуться на главную</a>
+    <header class="header">
+      <div class="container header__container">
+        <a href="./index.html" class="header__logo" aria-label="NurturaRx Home">
+          <img src="/img/logo.svg" alt="NurturaRx" width="155" height="36" />
+        </a>
+
+        <nav class="header__nav nav" aria-label="Main Navigation">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="./index.html" class="nav__link">Home</a>
+            </li>
+            <li class="nav__item">
+              <a href="./index.html#about" class="nav__link">About us</a>
+            </li>
+            <li class="nav__item">
+              <a href="./products.html" class="nav__link">Products</a>
+            </li>
+            <li class="nav__item">
+              <a href="./news.html" class="nav__link nav__link--active"
+                >News &amp; Updates</a
+              >
+            </li>
+          </ul>
+          <a href="./contact.html" class="btn header__btn header__btn--mobile"
+            >Contact us</a
+          >
+        </nav>
+
+        <a href="./contact.html" class="btn header__btn">Contact us</a>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span class="burger__line burger__line--top"></span>
+          <span class="burger__line burger__line--bottom"></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="updates-bar">
+      <div class="container">
+        <p class="updates-bar__text">
+          Updates: We have taken an important decision to move forward with our
+          upscaling our office at our new location.
+        </p>
+      </div>
+    </div>
+    <main>
+      <section class="news news--page" id="news">
+        <div class="container">
+          <h1 class="section-title news__page-title">
+            Latest News &amp; Blogs
+          </h1>
+
+          <article class="featured-news">
+            <div class="featured-news__top">
+              <div class="featured-news__img">
+                <img
+                  src="/img/news-featured.jpg"
+                  alt="NurturaRx laboratory research"
+                  width="540"
+                  height="420"
+                />
+              </div>
+
+              <div class="featured-news__intro">
+                <h2 class="featured-news__title">
+                  NurturaRx Recognized as &ldquo;Top Emerging Pharmaceutical
+                  Company&rdquo; at Industry Awards
+                </h2>
+                <time class="featured-news__date" datetime="2024-04-18"
+                  >April 18, 2024</time
+                >
+                <p class="featured-news__lead">
+                  <strong>NurturaRx</strong> has been recognized as the
+                  &ldquo;<strong>Top Emerging Pharmaceutical Company</strong
+                  >&rdquo; at this year&rsquo;s
+                  <strong>Pharmaceutical Awards</strong>. This prestigious honor
+                  highlights the company&rsquo;s rapid growth, innovative
+                  product offerings, and commitment to healthcare excellence.
+                  <span class="featured-news__lead-extra">
+                    The award reflects the hard work and dedication of the
+                    entire NurturaRx team and their passion for delivering safe
+                    and effective medicines
+                  </span>
+                </p>
+              </div>
+            </div>
+
+            <div class="featured-news__body">
+              <p class="featured-news__desktop-only">
+                The award reflects the hard work and dedication of the entire
+                NurturaRx team and their passion for delivering safe and
+                effective medicines. &ldquo;We are honored to receive this
+                recognition,&rdquo; said Mr/Ms XYZ, CEO of NurturaRx. &ldquo;It
+                inspires us to continue pushing the boundaries of innovation in
+                pharmaceuticals and to keep delivering value to our customers
+                around the world.&rdquo;
+              </p>
+              <p>
+                At MedTech Innovations, we believe that the future of healthcare
+                lies in the integration of technology and patient care. Our
+                latest research highlights the importance of personalized
+                medicine in improving treatment outcomes. Dr. Emily Carter, our
+                Chief Medical Officer, states, &ldquo;By tailoring treatments to
+                individual genetic profiles, we can enhance efficacy and
+                minimize side effects. This approach not only empowers patients
+                but also fosters a more collaborative relationship between
+                healthcare providers and patients.&rdquo; As we continue to
+                explore new frontiers in medical technology, our commitment to
+                advancing patient care remains unwavering.
+              </p>
+              <p>
+                At HealthTech Solutions, we are convinced that the future of
+                medicine hinges on the fusion of technology and patient
+                engagement. Our recent findings underscore the significance of
+                customized healthcare in enhancing treatment results. Dr. Sarah
+                Thompson, our Head of Medical Affairs, remarks, &ldquo;By
+                adjusting therapies to match individual genetic makeups, we can
+                boost effectiveness and reduce adverse effects. This strategy
+                not only empowers individuals but also nurtures a more
+                cooperative dynamic between healthcare professionals and
+                patients.&rdquo; As we persist in pushing the boundaries of
+                medical innovation, our dedication to improving patient care
+                remains steadfast.
+              </p>
+            </div>
+          </article>
+          <div class="news__grid news__grid--archive" id="newsArchiveGrid">
+            <!-- Карточка 1 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-1.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+
+            <!-- Карточка 2 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-2.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+
+            <!-- Карточка 3 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-3.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+
+            <!-- Карточка 4 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-1.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+
+            <!-- Карточка 5 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-2.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+            <!-- Карточка 6 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-3.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+
+            <!-- Карточка 7 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-1.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+
+            <!-- Карточка 8 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-2.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+
+            <!-- Карточка 9 -->
+            <article class="news-card">
+              <div class="news-card__img">
+                <img
+                  src="/img/news-3.jpg"
+                  alt="Sustainable Practices in Pharmaceuticals"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Sustainable Practices in Pharmaceuticals
+                </h3>
+                <p class="news-card__text">
+                  <strong>NurturaRx</strong>, we are committed to advancing
+                  healthcare by developing innovative pharmaceutical solutions
+                  that improve lives....
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="news__footer news__footer--archive">
+            <button class="btn" type="button" id="newsLoadMore">
+              Load More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Форма обратной связи (Contact Us CTA) -->
+      <section class="cta" id="contact">
+        <div class="container">
+          <div class="cta__box">
+            <div class="cta__content">
+              <h2 class="cta__title">Contact Us</h2>
+              <p class="cta__subtitle">Have a question? We're here to help.</p>
+
+              <form class="cta__form" action="#" method="post">
+                <label class="visually-hidden" for="cta-email"
+                  >Email address</label
+                >
+                <input
+                  class="cta__input"
+                  id="cta-email"
+                  type="email"
+                  placeholder="info@nurturarx.com"
+                  required
+                />
+                <button class="btn cta__submit" type="submit">
+                  Contact Us
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer__outer">
+        <div class="footer__box">
+          <div class="footer__grid">
+            <div class="footer__info">
+              <a href="./index.html" class="footer__brand">NurturaRx</a>
+              <address class="footer__address">
+                <p>New York Street, US-242424</p>
+                <a href="tel:+12342232324">+1 234 223 2324</a>
+              </address>
+
+              <ul class="footer__socials" aria-label="Social media">
+                <li>
+                  <a href="#" aria-label="Facebook">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" aria-label="LinkedIn">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" aria-label="Twitter">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="#" aria-label="YouTube">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3 class="footer__heading">COMPANY</h3>
+              <ul class="footer__list">
+                <li><a href="./index.html#about">About</a></li>
+                <li><a href="./products.html">Products</a></li>
+                <li><a href="./news.html">News &amp; Updates</a></li>
+                <li><a href="./contact.html">Career</a></li>
+              </ul>
+            </div>
+
+            <div class="footer__col">
+              <h3 class="footer__heading">HELP</h3>
+              <ul class="footer__list">
+                <li><a href="./contact.html">Customer Support</a></li>
+                <li><a href="./contact.html">Terms &amp; Conditions</a></li>
+                <li><a href="./contact.html">Privacy Policy</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <p class="footer__copy-desktop">
+              © Copyright 2024, All Rights Reserved by NurturaRx Inc.
+            </p>
+            <p class="footer__copy-mobile">© 2024 NurturaRx Inc.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
     <script type="module" src="/src/js/main.js"></script>
   </body>
 </html>
