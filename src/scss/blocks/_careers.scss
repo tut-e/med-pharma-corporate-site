@@ -1,0 +1,136 @@
+.careers {
+  padding: 56px 0 80px;
+
+  @media (max-width: 767px) {
+    padding: 40px 0 60px;
+  }
+
+  &__title {
+    margin-bottom: 48px;
+
+    @media (max-width: 767px) {
+      margin-bottom: 32px;
+    }
+  }
+
+  &__list {
+    max-width: 1060px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+.career-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 32px 40px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: #cbd5e1;
+  }
+
+  @media (max-width: 767px) {
+    padding: 28px 24px;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+
+    @media (max-width: 767px) {
+      flex-direction: column;
+      text-align: center;
+      gap: 20px;
+    }
+  }
+
+  &__title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #334155;
+    margin: 0 0 6px;
+
+    @media (max-width: 767px) {
+      font-size: 18px;
+    }
+  }
+
+  &__date {
+    display: block;
+    font-size: 14px;
+    color: #64748b;
+  }
+
+  &__btn {
+    padding: 10px 28px;
+    font-size: 14px;
+    border-radius: 8px;
+    flex-shrink: 0;
+
+    @media (max-width: 767px) {
+      min-width: 160px;
+    }
+  }
+
+  /* Состояние открытой карточки (Packing Assistant на макете) */
+  &.is-open {
+    .career-card__btn {
+      display: none;
+    }
+
+    @media (max-width: 767px) {
+      .career-card__header {
+        align-items: flex-start;
+        text-align: left;
+      }
+
+      .career-card__title {
+        font-size: 16px;
+      }
+
+      .career-card__date {
+        font-size: 13px;
+      }
+    }
+  }
+
+  &__details {
+    margin-top: 24px;
+  }
+
+  &__subtitle {
+    font-size: 15px;
+    font-weight: 500;
+    color: #475569;
+    margin: 0 0 8px;
+
+    &:not(:first-child) {
+      margin-top: 16px;
+    }
+  }
+
+  &__bullets {
+    margin: 0;
+    padding-left: 20px;
+    list-style-type: disc;
+
+    li {
+      font-size: 14px;
+      line-height: 1.65;
+      color: #475569;
+      margin-bottom: 4px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
