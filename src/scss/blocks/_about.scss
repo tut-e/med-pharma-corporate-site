@@ -27,6 +27,10 @@
       grid-template-columns: 1fr;
       gap: 32px;
     }
+    @include mobile-sm {
+      grid-template-columns: 1fr;
+      gap: 64px;
+    }
   }
 
   &__media {
