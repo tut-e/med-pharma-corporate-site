@@ -5,6 +5,14 @@
   padding: 96px 0;
   background-color: $color-primary;
 
+  &.values--light {
+    background-color: $color-white;
+
+    .values__title {
+      color: $color-accent;
+    }
+  }
+
   @include tablet {
     padding: 72px 0;
   }
