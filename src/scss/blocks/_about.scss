@@ -113,3 +113,28 @@
     min-width: 180px;
   }
 }
+
+.about--page {
+  padding-top: 56px;
+
+  @media (max-width: 767px) {
+    padding-top: 40px;
+  }
+
+  .about__grid {
+    align-items: center;
+  }
+}
+
+.about__extra-text {
+  max-width: 1060px;
+  margin: 40px auto 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #475569;
+
+  @media (max-width: 767px) {
+    margin-top: 24px;
+    font-size: 15px;
+  }
+}
